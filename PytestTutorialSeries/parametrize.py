@@ -3,6 +3,7 @@ import pytest
 def add_numbers(a, b):
     return a + b
 
+
 @pytest.mark.parametrize("a, b, expected", [
     (2, 3, 5),
     (1, 1, 2),
