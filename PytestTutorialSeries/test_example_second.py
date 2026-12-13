@@ -1,3 +1,6 @@
+import pytest
+
+
 def is_even_or_odd(num):
     if num % 2 == 0:
         return "Even"
@@ -14,6 +17,7 @@ def test_odd_number():
     print(f"Testing (5): '{result}'")
     # assert result == "Odd"
 
+@pytest.mark.regression
 def test_large_even_number():
     result = is_even_or_odd(100000000000000)
     print(f"Testing (1000000): '{result}'")

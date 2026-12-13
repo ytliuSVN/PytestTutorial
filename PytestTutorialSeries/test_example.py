@@ -7,17 +7,18 @@ def is_even_or_odd(num):
     else:
         return "Odd"
 
-@pytest.mark.smoke
 def test_even_number():
     result = is_even_or_odd(4)
     print(f"Testing (4): '{result}'")
 
-
+@pytest.mark.skip(reason="Functionality not implemented yet")
 def test_odd_number():
     result = is_even_or_odd(5)
     print(f"Testing (5): '{result}'")
 
-@pytest.mark.smoke
+feature_available = False
+
+@pytest.mark.skipif(not feature_available, reason="Feature not available")
 def test_large_even_number():
     result = is_even_or_odd(100000000000000)
     print(f"Testing (1000000): '{result}'")
