@@ -8,3 +8,10 @@ dependencies = []
 dev = [
     "pytest>=8.4.2",
 ]
+
+[tool.pytest.ini_options]
+markers = [
+    "smoke: Smoke tests",
+    "regression: Regression tests",
+    "e2e: End-to-end tests",
+]
